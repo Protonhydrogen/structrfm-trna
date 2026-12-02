@@ -188,6 +188,12 @@ public textbook demo described in `examples/README.md`. The UI button
 * This port keeps the analysis API, job model and export formats of the original
   internal tool; only imports, paths, configuration and packaging were adapted.
 
+## Citation
+
+If you use structRFM predictions or embeddings from this workbench, please cite the original model paper.
+
+Zhu, H. et al. An open structure-guided RNA foundation model for generalizable prediction. *Nature* (2026). [doi:10.1038/s41586-026-11210-2](https://www.nature.com/articles/s41586-026-11210-2)
+
 ## Licence
 
 MIT - see `LICENSE`. Copyright (c) 2026 structrfm-trna contributors.
