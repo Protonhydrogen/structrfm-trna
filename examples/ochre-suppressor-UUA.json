@@ -1,0 +1,10 @@
+{
+  "id": "ecoli-tRNA-Lys-ochre-suppressor-UUA",
+  "description": "Classic ochre (UAA) suppressor: the same tRNA-Lys with anticodon position 36 U->A, so the anticodon reads UUA.",
+  "source": "Derived from examples/wt-tRNA-Lys-UUU.json; supN amber/ochre suppressor literature.",
+  "cca_mode": "as_is",
+  "length_nt": 76,
+  "sequence": "GGGUCGUUAGCUCAGUUGGUAGAGCAGUUGACUUUAAAUCAAUUGGUCGCAGGUUCGAAUCCUGCACGACCCACCA",
+  "mutated_position": 36,
+  "note": "Public textbook alignment demo. No research information."
+}

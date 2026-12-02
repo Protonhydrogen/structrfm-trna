@@ -1,0 +1,57 @@
+{
+  "name": "dsh-structrfm-trna",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Local tRNA workbench: structRFM secondary structure, embeddings, mutant comparison and exports; runs as a DSH plugin or as a standalone web app.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./client": "./dsh/client.js",
+    "./web/*": "./web/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "core",
+    "server",
+    "web",
+    "dsh",
+    "docs",
+    "examples",
+    "tests",
+    "README.md",
+    "LICENSE",
+    "requirements.txt",
+    "config.example.json",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "start": "python server/app.py",
+    "start:config": "python server/app.py --config config.json",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "trna",
+    "rna",
+    "structure",
+    "dsh-plugin",
+    "bioinformatics"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}

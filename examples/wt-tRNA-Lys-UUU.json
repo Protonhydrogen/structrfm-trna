@@ -1,0 +1,9 @@
+{
+  "id": "ecoli-tRNA-Lys-UUU",
+  "description": "Wild-type E. coli tRNA-Lys with anticodon UUU (public reference sequence).",
+  "source": "ENA ANLY01000046.1:49532..49607, annotated tRNA-Lys",
+  "cca_mode": "as_is",
+  "length_nt": 76,
+  "sequence": "GGGUCGUUAGCUCAGUUGGUAGAGCAGUUGACUUUUAAUCAAUUGGUCGCAGGUUCGAAUCCUGCACGACCCACCA",
+  "note": "Public textbook alignment demo. No research information."
+}

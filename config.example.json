@@ -1,0 +1,33 @@
+{
+  "_comment": "Placeholders only. Copy to config.json (gitignored) and fill in real paths, or use the TRNA_* environment variables. See README.md.",
+  "data_root": "./.trna-data",
+  "jobs_root": "./.trna-data/jobs",
+  "cache_root": "./.trna-data/cache",
+  "temp_root": "./.trna-data/tmp",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "token": "",
+  "molstarDir": "",
+  "toolsDir": "",
+  "tertiary": {},
+  "checkpoint_root": "<ABSOLUTE_PATH_TO_DIR_WITH_STRUCTRFM_CHECKPOINTS>",
+  "checkpoint_files": {
+    "structRFM_checkpoint.tar.gz": {
+      "sha256": "<SHA256_OF_CHECKPOINT_ARCHIVE>"
+    },
+    "structRFM_SSP_bpRNA1m.pt": {
+      "sha256": "<SHA256_OF_SSP_CHECKPOINT>"
+    },
+    "structRFM_SSP_RNAStrAlign.pt": {
+      "sha256": "<SHA256_OF_SSP_CHECKPOINT>"
+    }
+  },
+  "base_checkpoint": "<ABSOLUTE_PATH_TO_EXTRACTED_STRUCTRFM_BACKBONE_DIR>",
+  "base_model_sha256": "<SHA256_OF_BACKBONE_WEIGHTS>",
+  "structrfm_commit": "<UPSTREAM_COMMIT_OF_STRUCTRFM>",
+  "folding_commit": "<UPSTREAM_COMMIT_OF_BPFOLD>",
+  "source_root": "<ABSOLUTE_PATH_TO_STRUCTRFM_SOURCE_TREE>",
+  "fold_interface_dir": "<ABSOLUTE_PATH_TO_FOLD_INTERFACE_DIR>",
+  "vienna_python": "<ABSOLUTE_PATH_TO_PYTHON_WITH_VIENNARNA>",
+  "shared_cuda_site": ""
+}

@@ -1,0 +1,10 @@
+# Local DSH plugin registration for structRFM-tRNA.
+# Add this block to your DSH cordis patch file (for example ~/.dsh/cordis.patch.yml)
+# and restart DSH. Keep the id stable so a re-install does not duplicate it.
+#
+# "name" is resolved by DSH: use the package name once published, or a file URL
+# such as file:///path/to/structrfm-trna/dsh/index.js for a local checkout.
+- insert:
+    - id: dsh-structrfm-trna
+      name: dsh-structrfm-trna
+      config: {}

@@ -1,0 +1,25 @@
+# structRFM-tRNA -- optional scientific stack.
+#
+# The web UI, sequence parsing, the job model, comparison and exports in this
+# repository import ONLY the Python standard library. Everything listed below
+# is optional and only enables real model inference / folding / numbering.
+# No model weights or checkpoints are shipped with this repository.
+
+# --- numerics (used by the shipped inference and tertiary modules) ---
+numpy>=1.24
+
+# --- inference backends: install from their upstream projects, bring weights ---
+# torch>=2.1
+# transformers>=4.38
+# structRFM            (Python package of the structRFM model)
+# BPfold               (folding head used by the secondary-structure checkpoint)
+
+# --- secondary structure free energies (external binary + Python binding) ---
+# ViennaRNA>=2.6
+
+# --- Sprinzl numbering (external tools) ---
+# infernal (cmalign) + sprinx, wired through
+# TRNA_CMALIGN / TRNA_SPRINX_PYTHON -- see docs/PARAMETERS.md
+
+# --- 3D viewer (not bundled, not required) ---
+# Mol* distribution, served from an absolute directory via molstarDir
